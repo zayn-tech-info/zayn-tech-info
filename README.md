@@ -1,6 +1,30 @@
 # 💫 About Me::
 👨‍💻 I write code with purpose, not just syntax.<br>🚀 From simple ideas to complex apps, I keep pushing limits.<br>⚡ Learning daily — Web Dev → AI/ML → Web3 → Beyond.<br>My goal Build things that matter, stay consistent, and inspire...
 
+## Featured live work
+
+- [Shopydash](https://shopydash.com) — live campus marketplace I founded and built end to end: escrow payments, vendor KYC and bank verification, refunds and disputes, WhatsApp order notifications. React, Node.js, Express, MongoDB.
+- [Rigtch.fm](https://rigtch.fm) — live Spotify statistics product where I am a major contributor and lead the frontend, plus backend work when the Spotify API data is not enough.
+- StartupVerse — founder collaboration platform backend I rebuilt at Genomac: authentication, founder profiles, organizations, talent matching, teams, invitations, cohorts, milestones, notifications, real-time messaging and presence. Node.js, Express, Mongoose.
+- [ProductBid](https://productbid.click) — live product launch platform I built, with voting, XP, levels and badges.
+- [Sabi](https://sabi.zayn.codes) — AI assistant live on WhatsApp and Telegram that explains crypto in local language and accepts voice notes.
+- [Book Lume](https://booklume.org) — live booking website I built for a client business.
+- Portfolio: [zayn.codes](https://zayn.codes)
+
+## Backend services and skills
+
+I build complete backends end to end: accounts and security, identity verification, document and file storage, notifications, admin dashboards, and AI assistance built into real products.
+
+- Node.js, TypeScript, Express, REST APIs
+- Authentication and account security: passwordless signup, OTP, PIN authorisation, OAuth, encrypted tokens
+- Identity verification and KYC flows, consent and sharing controls
+- PostgreSQL, Supabase, MongoDB, Mongoose, Drizzle
+- Document storage, file uploads, PDF generation, expiry and renewal tracking
+- Payments, escrow ledgers, refunds, disputes, webhook settlement
+- WhatsApp, Telegram and SMS notifications, third-party API integrations
+- AI agents and LLM features, MCP servers, voice-note handling
+- Admin dashboards, commission and records tracking
+- Docker deployment, Jest testing, data-protection-aware design (NDPA 2023)
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/CFVaEE7j) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/zayntech.info) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_zayn.ai_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/zayntechinfo) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/zayn_ai/) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@_zayn.ai_) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/zayntech_info) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@UCKq0lxMHqWynZh187i7hAIQ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yakubuabdulbasitadeniyi@gmail.com) 
